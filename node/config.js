@@ -7,7 +7,6 @@ module.exports = {
     hunspell: false, // fixme
     analyze: false // fixme
   },
-  plugins: [ 'SourceWrite_RST' ],
   delays: {
     heartbeat: 25000,    // server will send heartbeat 'ping' to client every 25 sec
     inactive: 5*60000, // wait for 5 minutes for connection restoring

@@ -1,0 +1,2 @@
+{"template":[{"ro":1,"text":"Hello, world!"},""],"modules":{},"level":"info","message":"clone created"}
+{"agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36","ip":"::1","proto":"websocket","level":"info","message":"connect"}
