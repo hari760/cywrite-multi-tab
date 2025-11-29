@@ -1,0 +1,205 @@
+{"direction":"fwd","level":"debug","message":"start_playback"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"z":2,"k":"resize","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":2,"z_transaction":null,"csn":11114,"t":1762056890925,"k":"resize","undo":null,"chkpnt":null,"viewport_width":596,"viewport_height":580,"char_width":8.797,"char_height":23,"interline":2,"rows":23,"cols":67,"lpane_width":322,"rpane_width":322,"fb_width":300,"margin":10},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":3,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":3,"z_transaction":null,"csn":11114,"t":1762056890951,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":0},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":4,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":4,"z_transaction":null,"csn":11114,"t":1762056890951,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":1},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":5,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":5,"z_transaction":null,"csn":11114,"t":1762056890951,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":2},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":6,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":6,"z_transaction":null,"csn":11114,"t":1762056890951,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":3},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":7,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":7,"z_transaction":null,"csn":11114,"t":1762056890951,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":4},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":8,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":8,"z_transaction":null,"csn":11114,"t":1762056890951,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":5},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":9,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":9,"z_transaction":null,"csn":11114,"t":1762056890951,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":6},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":10,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":10,"z_transaction":null,"csn":11114,"t":1762056890951,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":7},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":11,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":11,"z_transaction":null,"csn":11114,"t":1762056890952,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":8},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":12,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":12,"z_transaction":null,"csn":11114,"t":1762056890952,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":9},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":13,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":13,"z_transaction":null,"csn":11114,"t":1762056890952,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":10},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":14,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":14,"z_transaction":null,"csn":11114,"t":1762056890952,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":11},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":15,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":15,"z_transaction":null,"csn":11114,"t":1762056890952,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":12},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":16,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":16,"z_transaction":null,"csn":11114,"t":1762056890952,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":13},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":17,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":17,"z_transaction":null,"csn":11114,"t":1762056890952,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":14},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":18,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":18,"z_transaction":null,"csn":11114,"t":1762056890952,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":15},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":19,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":19,"z_transaction":null,"csn":11114,"t":1762056890952,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":16},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":20,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":20,"z_transaction":null,"csn":11114,"t":1762056890952,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":17},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":21,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":21,"z_transaction":null,"csn":11114,"t":1762056890952,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":18},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":22,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":22,"z_transaction":null,"csn":11114,"t":1762056890952,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":19},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":23,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":23,"z_transaction":null,"csn":11114,"t":1762056890952,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":20},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":24,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":24,"z_transaction":null,"csn":11114,"t":1762056890952,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":21},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":25,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":25,"z_transaction":null,"csn":11114,"t":1762056890952,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":22},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":26,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":26,"z_transaction":null,"csn":11114,"t":1762056890952,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":23},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":27,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":27,"z_transaction":null,"csn":11114,"t":1762056890952,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":24},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":28,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":28,"z_transaction":null,"csn":11114,"t":1762056890952,"k":"paragraph_id","undo":null,"chkpnt":null,"npd":25},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":29,"k":"cursor","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":29,"z_transaction":null,"csn":11114,"t":1762056890979,"k":"cursor","undo":null,"chkpnt":null,"cur_row":0,"cur_col":0,"top_row":0,"cur":{"npd":0,"offset":0}},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":30,"k":"set_tab","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":30,"z_transaction":null,"csn":11114,"t":1762056890980,"k":"set_tab","undo":null,"chkpnt":null,"tab":0},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":31,"k":"resize","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":31,"z_transaction":null,"csn":11114,"t":1762056890983,"k":"resize","undo":null,"chkpnt":null,"viewport_width":673,"viewport_height":580,"char_width":9.896,"char_height":26,"interline":4,"rows":19,"cols":68,"cur_row":0,"cur_col":0,"top_row":0,"lpane_width":267.28,"rpane_width":300,"fb_width":300,"margin":10},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":32,"k":"cursor","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":32,"z_transaction":null,"csn":11114,"t":1762056890984,"k":"cursor","undo":null,"chkpnt":null,"cur_row":0,"cur_col":30,"top_row":0,"cur":{"npd":0,"offset":0}},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":33,"k":"focus","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":33,"z_transaction":null,"csn":11114,"t":1762056891488,"k":"focus","undo":null,"chkpnt":null,"is_focused":true},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"channel":"eye","msg":{"z":2,"t":1762056891772,"k":"fix","z_act":null,"start":1762056891772,"dur":null,"x":295,"y":128,"json":null},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"channel":"eye","msg":{"z":3,"t":1762056891933,"k":"end","z_act":null,"start":1762056891772,"dur":161,"x":295,"y":128,"json":null},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":34,"k":"set_tab","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":34,"z_transaction":null,"csn":11114,"t":1762056897213,"k":"set_tab","undo":null,"chkpnt":null,"tab":1},"tab":1,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":35,"k":"resize","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":35,"z_transaction":null,"csn":11114,"t":1762056897227,"k":"resize","undo":null,"chkpnt":null,"viewport_width":673,"viewport_height":580,"char_width":9.896,"char_height":26,"interline":4,"rows":19,"cols":68,"cur_row":0,"cur_col":30,"top_row":0,"lpane_width":267.28,"rpane_width":300,"fb_width":300,"margin":10},"tab":1,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"channel":"eye","msg":{"z":4,"t":1762056897892,"k":"fix","z_act":null,"start":1762056897892,"dur":null,"x":345,"y":149,"json":null},"tab":1,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"channel":"eye","msg":{"z":5,"t":1762056898028,"k":"end","z_act":null,"start":1762056897892,"dur":136,"x":345,"y":149,"json":null},"tab":1,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":36,"k":"set_tab","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":36,"z_transaction":null,"csn":11114,"t":1762056900477,"k":"set_tab","undo":null,"chkpnt":null,"tab":2},"tab":2,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":37,"k":"resize","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":37,"z_transaction":null,"csn":11114,"t":1762056900491,"k":"resize","undo":null,"chkpnt":null,"viewport_width":940,"viewport_height":580,"char_width":19.243,"char_height":50,"interline":26,"rows":7,"cols":48,"cur_row":0,"cur_col":30,"top_row":0,"lpane_width":0,"rpane_width":300,"fb_width":300,"margin":10},"tab":2,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":38,"k":"cursor","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":38,"z_transaction":null,"csn":11114,"t":1762056900492,"k":"cursor","undo":null,"chkpnt":null,"cur_row":0,"cur_col":0,"top_row":0,"cur":{"npd":25,"offset":0}},"tab":2,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"channel":"eye","msg":{"z":6,"t":1762056901399,"k":"fix","z_act":null,"start":1762056901399,"dur":null,"x":446,"y":138,"json":null},"tab":2,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"channel":"eye","msg":{"z":7,"t":1762056901534,"k":"end","z_act":null,"start":1762056901399,"dur":135,"x":446,"y":138,"json":null},"tab":2,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":39,"k":"set_tab","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":39,"z_transaction":null,"csn":11114,"t":1762056904166,"k":"set_tab","undo":null,"chkpnt":null,"tab":1},"tab":1,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":40,"k":"resize","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":40,"z_transaction":null,"csn":11114,"t":1762056904168,"k":"resize","undo":null,"chkpnt":null,"viewport_width":673,"viewport_height":580,"char_width":9.896,"char_height":26,"interline":4,"rows":19,"cols":68,"cur_row":0,"cur_col":0,"top_row":0,"lpane_width":267.28,"rpane_width":300,"fb_width":300,"margin":10},"tab":1,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":41,"k":"cursor","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":41,"z_transaction":null,"csn":11114,"t":1762056904169,"k":"cursor","undo":null,"chkpnt":null,"cur_row":0,"cur_col":30,"top_row":0,"cur":{"npd":13,"offset":0}},"tab":1,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"channel":"eye","msg":{"z":8,"t":1762056904901,"k":"fix","z_act":null,"start":1762056904901,"dur":null,"x":144,"y":149,"json":null},"tab":1,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"channel":"eye","msg":{"z":9,"t":1762056905020,"k":"end","z_act":null,"start":1762056904901,"dur":119,"x":144,"y":149,"json":null},"tab":1,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":42,"k":"set_tab","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":42,"z_transaction":null,"csn":11114,"t":1762056906804,"k":"set_tab","undo":null,"chkpnt":null,"tab":0},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":43,"k":"resize","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":43,"z_transaction":null,"csn":11114,"t":1762056906806,"k":"resize","undo":null,"chkpnt":null,"viewport_width":673,"viewport_height":580,"char_width":9.896,"char_height":26,"interline":4,"rows":19,"cols":68,"cur_row":0,"cur_col":30,"top_row":0,"lpane_width":267.28,"rpane_width":300,"fb_width":300,"margin":10},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"channel":"eye","msg":{"z":10,"t":1762056907444,"k":"fix","z_act":null,"start":1762056907444,"dur":null,"x":166,"y":151,"json":null},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"channel":"eye","msg":{"z":11,"t":1762056907563,"k":"end","z_act":null,"start":1762056907444,"dur":119,"x":166,"y":151,"json":null},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"z":44,"k":"focus","level":"debug","message":"applying event"}
+{"channel":"act","msg":{"z":44,"z_transaction":null,"csn":11114,"t":1762056912810,"k":"focus","undo":null,"chkpnt":null,"is_focused":false},"tab":0,"level":"debug","message":"process_message"}
+{"direction":"fwd","level":"debug","message":"proceed_playback"}
+{"level":"debug","message":"broadcast"}
+{"level":"debug","message":"broadcast"}

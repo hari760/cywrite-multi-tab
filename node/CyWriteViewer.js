@@ -92,6 +92,9 @@
 
     research_run: function() {
       var that=this;
+      if (typeof that.research_selected_tab === 'undefined') {
+        that.research_selected_tab = 0;
+      }
       $('.progress-bar').width('100%');
       $('.progress-bar>span').html('One moment, please...');
       $.getJSON('/api/research/session/'+this.token+'/data', function(data) {
@@ -113,6 +116,7 @@
         var was_overshadow = false;
         for (var i=0; i<x.length; i++) {
           x[i].r = {};
+          if(x[i].tab != that.research_selected_tab) continue;
           if (x[i].d.focus && x[i].d.focus.is_focused === false || x[i].d.eye && x[i].d.eye.is_calibrating) overshadow=true;
           if (x[i].d.focus && x[i].d.focus.is_focused === true || x[i].d.eye && x[i].d.eye.is_calibrating === false) overshadow=false;
 
@@ -163,6 +167,21 @@
 
           apnd += '</ul></div>';
           that.ps_toolbar.append(apnd);
+          
+          var tabNames = {0: 'Text 1', 1: 'Text 2', 2: 'Text 3'};
+          var currentTabName = tabNames[that.research_selected_tab] || 'Text 1';
+          that.ps_toolbar.append('<div class="dropdown" style="float:left; margin-left:10px;">'+
+            '<button type="button" class="btn btn-default dropdown-toggle" data-toggle="dropdown">'+
+            currentTabName + ' <span class="caret"></span></button>'+
+            '<ul class="dropdown-menu">'+
+            '<li><a href="#" class="dropdown-option" data-value="0">Text 1</a></li>'+
+            '<li><a href="#" class="dropdown-option" data-value="1">Text 2</a></li>'+
+            '<li><a href="#" class="dropdown-option" data-value="2">Text 3</a></li>'+
+            '</ul>'+
+          '</div>');
+
+          
+          
           that.ps_toolbar.append('<div class="btn-group" role="group" style="float:left; margin-left:10px;">'+
             '<button type="button" class="btn btn-default cw-btn-play cw-btn-play--10" data-play="-10"><i class="fa fa-backward"></i></button>'+
             '<button type="button" class="btn btn-primary cw-btn-play cw-btn-play-0" data-play="0"><i class="fa fa-pause"></i></button>'+
@@ -198,7 +217,17 @@
           });*/
 
           that.ps_toolbar.addClass('cw-tech-show');
-              
+          $('.dropdown-option').click(function(e) {
+            e.preventDefault();
+            var selectedTab = parseInt($(this).data('value'));
+            
+            // Update selected tab
+            that.research_selected_tab = selectedTab;
+            $('#cw-ps-toolbar').remove();
+            $('#cw-ps-graph').remove();
+            // Reprocess data and re-render
+            CW.async(that, 'research_run', 0);
+          });  
           $('.cw-btn-play').click(function(e) {
             $('.cw-btn-play').removeClass('btn-primary').addClass('btn-default');
             $(this).addClass('btn-primary').removeClass('btn-default');
@@ -518,7 +547,6 @@
         arr.push({ data: data1, shadowSize: 0, lines: { lineWidth: 2 } });
       }
       if (!that.clip) $.plot("#cw-ps-graph", arr, options);
-
       var s = parseInt(t*60);
       var h = parseInt(s/3600); s-=h*3600;
       var m = parseInt(s/60); s-=m*60;

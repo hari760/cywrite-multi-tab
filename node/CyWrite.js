@@ -2455,7 +2455,7 @@
 
       var ack = false;
 
-      this.display.log('<<<', inbox); // data
+      this.display.log('<<<', {inbox:inbox,tab:this.display.tab}); // data
 
       if (inbox.handshake) {
         this.display.process_handshake(inbox.handshake);

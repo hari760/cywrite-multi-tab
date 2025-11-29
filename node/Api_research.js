@@ -195,7 +195,7 @@ module.exports = function(CW) {
         }
 
         if (!CW.is_empty_object(out)) {
-          out_all.push({t: t1, z: that.broadcast_data.position.z, d: out});
+          out_all.push({t: t1, z: that.broadcast_data.position.z, d: out,tab:that.tab});
         }
 
         if (that.playback_direction === 'pause') {

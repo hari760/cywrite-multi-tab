@@ -1,0 +1,535 @@
+{"emulate_eye":true,"tabs":[{"features":"-blocks -copy","font_size":18,"interline":4},{"features":"-blocks -copy","font_size":18,"interline":4},{"font_size":35,"interline":26}],"template":[{"start_tab":"Text 1"},{"align":"center","ro":1,"styles":{"0":"bold"},"text":"Text 1"},{"ro":1,"text":"When faced with a particularly tough question on rounds during my intern year, I would run straight to the bathroom. There, I would flip through the medical reference book I carried in my pocket, find the answer and return to the group, ready to respond."},{"ro":1,"text":"    At the time, I believed that my job was to memorize, to know the most arcane of medical eponyms by heart. Surely an excellent clinician would not need to consult a book or a computer to diagnose a patient. Or so I thought then."},{"ro":1,"text":"    Not even two decades later, we find ourselves at the dawn of what many believe to be a new era in medicine, one in which artificial intelligence promises to write our notes, to communicate with patients, to offer diagnoses. The potential is dazzling. But as these systems improve and are integrated into our practice in the coming years, we will face complicated questions: Where does specialized expertise live? If the thought process to arrive at a diagnosis can be done by a computer \"co-pilot,\" how does that change the practice of medicine, for doctors and for patients?"},{"ro":1,"text":"    Though medicine is a field where breakthrough innovation saves lives, doctors are -- ironically -- relatively slow to adopt new technology."},{"ro":1,"text":"    Still, the idea of a computer diagnostician has long been compelling. Doctors have tried to make machines that can \"think\" like a doctor and diagnose patients for decades, like a Dr. House-style program that can take in a set of disparate symptoms and suggest a unifying diagnosis. But early models were time-consuming to employ and ultimately not particularly useful in practice. They were limited in their utility until advances in natural language processing made generative A.I. -- in which a computer can actually create new content in the style of a human -- a reality. This is not the same as looking up a set of symptoms on Google; instead, these programs have the ability to synthesize data and \"think\" much like an expert."},{"ro":1,"text":"    To date, we have not integrated generative A.I. into our work in the intensive care unit. But it seems clear that we inevitably will. One of the easiest ways to imagine using A.I. is when it comes to work that requires pattern recognition, such as reading X-rays. Even the best doctor may be less adept than a machine when it comes to recognizing complex patterns without bias. There is also a good deal of excitement about the possibility for A.I. programs to write our daily patient notes for us as a sort of electronic scribe, saving considerable time."},{"ro":1,"text":"    Beyond saving us time, the intelligence in A.I. -- if used well -- could make us better at our jobs. Dr. Francisco Lopez-Jimenez, the co-director of A.I. in cardiology at the Mayo Clinic, has been studying the use of A.I. to read electrocardiograms, or ECGs, which are a simple recording of the heart's electrical activity. An expert cardiologist can glean all sorts of information from an ECG, but a computer can glean more, including an assessment of how well the heart is functioning -- which could help determine who would benefit from further testing."},{"ro":1,"text":"    Even more remarkably, Dr. Lopez-Jimenez and his team found that when asked to predict age based on an ECG, the A.I. program would from time to time give an entirely incorrect response. At first, the researchers thought the machine simply wasn't great at age prediction based on the ECG -- until they realized that the machine was offering the \"biological\" rather than chronological age, explained Dr. Lopez-Jimenez. Based on the patterns of the ECG alone, the A.I. program knew more about a patient's aging than a clinician ever could."},{"ro":1,"text":"    And this is just the start. Some studies are using A.I. to try to diagnose a patient's condition based on voice alone. Researchers promote the possibility of A.I. to speed drug discovery. But as an intensive care unit doctor, I find that what is most compelling is the ability of generative A.I. programs to diagnose a patient."},{"ro":1,"text":"    Dr. Adam Rodman, an internist at Beth Israel Deaconess Hospital in Boston and a historian, found that the majority of his medical students are using Chat GPT already, to help them on rounds or even to help predict test questions. Curious about how A.I. would perform on tough medical cases, Dr. Rodman gave the notoriously challenging New England Journal of Medicine weekly case -- and found that the program offered the correct diagnosis in a list of possible diagnoses just over 60 percent of the time. This performance is most likely better than any individual could accomplish."},{"ro":1,"text":"    Even when it comes to A.I. writing our notes for us, Dr. Rodman sees a trade-off. After all, notes are not simply drudgery; they also represent a time to take stock, to review the data and reflect on what comes next for our patients. If we offload that work, we surely gain time, but maybe we lose something too."},{"ro":1,"text":"    But there is a balance here. Maybe the diagnoses offered by A.I. will become an adjunct to our own thought processes, not replacing us but allowing us all the tools to become better. A.I. can be part of that process, just one more tool that we use, but it will never replace a hand at the bedside, eye contact, understanding -- what it is to be a doctor.^"},{"start_tab":"Text 2"},{"align":"center","ro":1,"styles":{"0":"bold"},"text":"Text 2"},{"ro":1,"text":"A 49-year-old female notices new-onset vaginal bleeding over the past several days. She becomes concerned and seeks advice from her long-time family physician. When she calls, she is surprised to hear responses from an artificial intelligence (AI) platform. The call begins with an extensive library of prompts. When she presses 0 to speak with a human, she is told the next available appointment is in nine weeks. She hangs up and redials to discuss her problem with a pleasant computer voice, which almost sounds like a real person and asks her to describe her problem--eventually responding with a long-winded response with possible explanations for her bleeding. It then utilizes a proprietary algorithm to make recommendations which include lifestyle changes and watchful waiting, with instructions to dial back if the problem persists."},{"ro":1,"text":"    Eventually, she loses patience and decides to visit the office in person. After briefly seeing her in the office, her doctor is concerned and orders a CT scan with the smart scheduler that uses a complex triage algorithm to schedule her imaging in 1-2 days. She then receives the results of the CT scan in an email and again goes through the scheduler system to book her surgery, which is again triaged based on perceived medical urgency. The night before the operation, the pre-operative anesthesia system automatically calls and asks dozens of questions through various menus, ending with lengthy instructions regarding eating, drinking, and pre-operative care. The program does not offer time to address her fears of going under anesthesia."},{"ro":1,"text":"    The day of surgery, everything is increasingly efficient due to new AI-based systems. The operating room team already has her medical history in the electronic record, and she immediately goes to the operating room without needing to meet with the anesthesiologist or surgeon. All goes well, and four days later she gets an email with instructions to call a number and use a six-digit code to get information on the results of an ovarian biopsy. Then, a computer-generated AI voice informs her that she has high-grade serous ovarian cancer with metastasis."},{"ro":1,"text":"    She breaks down and drops the phone in tears. There is nobody to comfort her, let alone answer her endless questions. Is this the nightmare scenario for future patients in our rapidly evolving healthcare system, or a reality in the setting of ongoing physician shortages, skyrocketing medical costs, and \"manmade medical errors\"?"},{"ro":1,"text":"    In order to preserve our sense of  compassion and humanity, healthcare providers must prioritize human-to-human communication when we deliver delicate news in order to foster caring relationships with our patients. This forms the basis of the humanity of medicine and the sacred doctor-patient relationship."},{"ro":1,"text":"    That said, no health care provider can disagree that tedious tasks currently take us away from face-to-face, direct patient care. A study in JAMA Internal Medicine found that AI assistants may hold value in composing routine notes or drafting responses to a skyrocketing number of electronic messages from patients as physician demands and burnout rise. Simply put, this work is a call to action for the medical establishment to look inward and determine how we can prioritize the human connection among doctors and patients while taking advantage of AI."},{"ro":1,"text":"    Overall, it appears that doctors are optimistic--but also expressing caution--regarding the potential for AI and large language models becoming part of a toolkit for promoting more effective communication between patients and healthcare providers. Certainly, this technology holds promise, as science communication for years has been marred by complexity and inaccessibility to the lay public. Using AI to better communicate health advice and medical literature with the public will be valuable."},{"ro":1,"text":"    As total medical knowledge grows exponentially, it is impossible for doctors to stay abreast of all medical advances and retain such detailed knowledge in our brains. On the contrary, both AI and robotics will inevitably be more effective in cataloging constantly changing medical knowledge. This can support evidence-based management for patients. However, physicians must hold onto their unique and special gifts of humanism and empathetic care for patients."},{"ro":1,"text":"    We feel that the most effective way to restore empathy and compassion as the cornerstone of physician communication to patients is not by modeling or a framework suggested by AI or chatbots; instead, this requires a focus on human-to-human teaching and dialogue. Education surrounding humanities, social sciences, and the science of communication are just as vital as teaching physicians about anatomy and physiology. Certainly, education about emerging technologies and medical devices will also become important so providers can best incorporate these innovations to improve care without compromising patient experiences."},{"ro":1,"text":"    In the past, bedside teaching in medical school was an art practiced by careful observation and listening, with particular attention to eyes and body language as our professors handed down the invaluable unwritten and unspoken ways to express care, concern, and empathy for our patients. This human interaction has proven implications for patient satisfaction, motivation, and adherence to treatment recommendations."},{"ro":1,"text":"    Such unique and unspoken methods of communication of human emotions and interactions cannot be taught by AI or chatbots. Granted, medicine is often criticized for being decades behind in innovation, and as AI technology grows, health professionals should certainly embrace its benefits. However, they must also remain true to their values and the oath they have taken to serve their patients. It is in the patient's best interest for physicians to stay attuned to these trends and understand the benefits and risks of modern innovations in care."},{"start_tab":"Your Essay"},""],"modules":{},"level":"info","message":"clone created"}
+{"agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36","ip":"::1","proto":"websocket","level":"info","message":"connect"}
+{"level":"info","message":"load_document"}
+{"ack":{"act":1},"cmd":[{"z":2,"t":1762903437182,"paragraphs":[{"start_tab":"Text 1"},{"text":"Text 1","npd":0,"align":"center","styles":{"0":"bold"},"tab":0,"ro":true,"z0":2,"z1":2},{"text":"When faced with a particularly tough question on rounds during my intern year, I would run straight to the bathroom. There, I would flip through the medical reference book I carried in my pocket, find the answer and return to the group, ready to respond.","npd":1,"align":"left","styles":{},"tab":0,"ro":true,"z0":2,"z1":2},{"text":"    At the time, I believed that my job was to memorize, to know the most arcane of medical eponyms by heart. Surely an excellent clinician would not need to consult a book or a computer to diagnose a patient. Or so I thought then.","npd":2,"align":"left","styles":{},"tab":0,"ro":true,"z0":2,"z1":2},{"text":"    Not even two decades later, we find ourselves at the dawn of what many believe to be a new era in medicine, one in which artificial intelligence promises to write our notes, to communicate with patients, to offer diagnoses. The potential is dazzling. But as these systems improve and are integrated into our practice in the coming years, we will face complicated questions: Where does specialized expertise live? If the thought process to arrive at a diagnosis can be done by a computer \"co-pilot,\" how does that change the practice of medicine, for doctors and for patients?","npd":3,"align":"left","styles":{},"tab":0,"ro":true,"z0":2,"z1":2},{"text":"    Though medicine is a field where breakthrough innovation saves lives, doctors are -- ironically -- relatively slow to adopt new technology.","npd":4,"align":"left","styles":{},"tab":0,"ro":true,"z0":2,"z1":2},{"text":"    Still, the idea of a computer diagnostician has long been compelling. Doctors have tried to make machines that can \"think\" like a doctor and diagnose patients for decades, like a Dr. House-style program that can take in a set of disparate symptoms and suggest a unifying diagnosis. But early models were time-consuming to employ and ultimately not particularly useful in practice. They were limited in their utility until advances in natural language processing made generative A.I. -- in which a computer can actually create new content in the style of a human -- a reality. This is not the same as looking up a set of symptoms on Google; instead, these programs have the ability to synthesize data and \"think\" much like an expert.","npd":5,"align":"left","styles":{},"tab":0,"ro":true,"z0":2,"z1":2},{"text":"    To date, we have not integrated generative A.I. into our work in the intensive care unit. But it seems clear that we inevitably will. One of the easiest ways to imagine using A.I. is when it comes to work that requires pattern recognition, such as reading X-rays. Even the best doctor may be less adept than a machine when it comes to recognizing complex patterns without bias. There is also a good deal of excitement about the possibility for A.I. programs to write our daily patient notes for us as a sort of electronic scribe, saving considerable time.","npd":6,"align":"left","styles":{},"tab":0,"ro":true,"z0":2,"z1":2},{"text":"    Beyond saving us time, the intelligence in A.I. -- if used well -- could make us better at our jobs. Dr. Francisco Lopez-Jimenez, the co-director of A.I. in cardiology at the Mayo Clinic, has been studying the use of A.I. to read electrocardiograms, or ECGs, which are a simple recording of the heart's electrical activity. An expert cardiologist can glean all sorts of information from an ECG, but a computer can glean more, including an assessment of how well the heart is functioning -- which could help determine who would benefit from further testing.","npd":7,"align":"left","styles":{},"tab":0,"ro":true,"z0":2,"z1":2},{"text":"    Even more remarkably, Dr. Lopez-Jimenez and his team found that when asked to predict age based on an ECG, the A.I. program would from time to time give an entirely incorrect response. At first, the researchers thought the machine simply wasn't great at age prediction based on the ECG -- until they realized that the machine was offering the \"biological\" rather than chronological age, explained Dr. Lopez-Jimenez. Based on the patterns of the ECG alone, the A.I. program knew more about a patient's aging than a clinician ever could.","npd":8,"align":"left","styles":{},"tab":0,"ro":true,"z0":2,"z1":2},{"text":"    And this is just the start. Some studies are using A.I. to try to diagnose a patient's condition based on voice alone. Researchers promote the possibility of A.I. to speed drug discovery. But as an intensive care unit doctor, I find that what is most compelling is the ability of generative A.I. programs to diagnose a patient.","npd":9,"align":"left","styles":{},"tab":0,"ro":true,"z0":2,"z1":2},{"text":"    Dr. Adam Rodman, an internist at Beth Israel Deaconess Hospital in Boston and a historian, found that the majority of his medical students are using Chat GPT already, to help them on rounds or even to help predict test questions. Curious about how A.I. would perform on tough medical cases, Dr. Rodman gave the notoriously challenging New England Journal of Medicine weekly case -- and found that the program offered the correct diagnosis in a list of possible diagnoses just over 60 percent of the time. This performance is most likely better than any individual could accomplish.","npd":10,"align":"left","styles":{},"tab":0,"ro":true,"z0":2,"z1":2},{"text":"    Even when it comes to A.I. writing our notes for us, Dr. Rodman sees a trade-off. After all, notes are not simply drudgery; they also represent a time to take stock, to review the data and reflect on what comes next for our patients. If we offload that work, we surely gain time, but maybe we lose something too.","npd":11,"align":"left","styles":{},"tab":0,"ro":true,"z0":2,"z1":2},{"text":"    But there is a balance here. Maybe the diagnoses offered by A.I. will become an adjunct to our own thought processes, not replacing us but allowing us all the tools to become better. A.I. can be part of that process, just one more tool that we use, but it will never replace a hand at the bedside, eye contact, understanding -- what it is to be a doctor.^","npd":12,"align":"left","styles":{},"tab":0,"ro":true,"z0":2,"z1":2},{"start_tab":"Text 2"},{"text":"Text 2","npd":13,"align":"center","styles":{"0":"bold"},"tab":1,"ro":true,"z0":2,"z1":2},{"text":"A 49-year-old female notices new-onset vaginal bleeding over the past several days. She becomes concerned and seeks advice from her long-time family physician. When she calls, she is surprised to hear responses from an artificial intelligence (AI) platform. The call begins with an extensive library of prompts. When she presses 0 to speak with a human, she is told the next available appointment is in nine weeks. She hangs up and redials to discuss her problem with a pleasant computer voice, which almost sounds like a real person and asks her to describe her problem--eventually responding with a long-winded response with possible explanations for her bleeding. It then utilizes a proprietary algorithm to make recommendations which include lifestyle changes and watchful waiting, with instructions to dial back if the problem persists.","npd":14,"align":"left","styles":{},"tab":1,"ro":true,"z0":2,"z1":2},{"text":"    Eventually, she loses patience and decides to visit the office in person. After briefly seeing her in the office, her doctor is concerned and orders a CT scan with the smart scheduler that uses a complex triage algorithm to schedule her imaging in 1-2 days. She then receives the results of the CT scan in an email and again goes through the scheduler system to book her surgery, which is again triaged based on perceived medical urgency. The night before the operation, the pre-operative anesthesia system automatically calls and asks dozens of questions through various menus, ending with lengthy instructions regarding eating, drinking, and pre-operative care. The program does not offer time to address her fears of going under anesthesia.","npd":15,"align":"left","styles":{},"tab":1,"ro":true,"z0":2,"z1":2},{"text":"    The day of surgery, everything is increasingly efficient due to new AI-based systems. The operating room team already has her medical history in the electronic record, and she immediately goes to the operating room without needing to meet with the anesthesiologist or surgeon. All goes well, and four days later she gets an email with instructions to call a number and use a six-digit code to get information on the results of an ovarian biopsy. Then, a computer-generated AI voice informs her that she has high-grade serous ovarian cancer with metastasis.","npd":16,"align":"left","styles":{},"tab":1,"ro":true,"z0":2,"z1":2},{"text":"    She breaks down and drops the phone in tears. There is nobody to comfort her, let alone answer her endless questions. Is this the nightmare scenario for future patients in our rapidly evolving healthcare system, or a reality in the setting of ongoing physician shortages, skyrocketing medical costs, and \"manmade medical errors\"?","npd":17,"align":"left","styles":{},"tab":1,"ro":true,"z0":2,"z1":2},{"text":"    In order to preserve our sense of  compassion and humanity, healthcare providers must prioritize human-to-human communication when we deliver delicate news in order to foster caring relationships with our patients. This forms the basis of the humanity of medicine and the sacred doctor-patient relationship.","npd":18,"align":"left","styles":{},"tab":1,"ro":true,"z0":2,"z1":2},{"text":"    That said, no health care provider can disagree that tedious tasks currently take us away from face-to-face, direct patient care. A study in JAMA Internal Medicine found that AI assistants may hold value in composing routine notes or drafting responses to a skyrocketing number of electronic messages from patients as physician demands and burnout rise. Simply put, this work is a call to action for the medical establishment to look inward and determine how we can prioritize the human connection among doctors and patients while taking advantage of AI.","npd":19,"align":"left","styles":{},"tab":1,"ro":true,"z0":2,"z1":2},{"text":"    Overall, it appears that doctors are optimistic--but also expressing caution--regarding the potential for AI and large language models becoming part of a toolkit for promoting more effective communication between patients and healthcare providers. Certainly, this technology holds promise, as science communication for years has been marred by complexity and inaccessibility to the lay public. Using AI to better communicate health advice and medical literature with the public will be valuable.","npd":20,"align":"left","styles":{},"tab":1,"ro":true,"z0":2,"z1":2},{"text":"    As total medical knowledge grows exponentially, it is impossible for doctors to stay abreast of all medical advances and retain such detailed knowledge in our brains. On the contrary, both AI and robotics will inevitably be more effective in cataloging constantly changing medical knowledge. This can support evidence-based management for patients. However, physicians must hold onto their unique and special gifts of humanism and empathetic care for patients.","npd":21,"align":"left","styles":{},"tab":1,"ro":true,"z0":2,"z1":2},{"text":"    We feel that the most effective way to restore empathy and compassion as the cornerstone of physician communication to patients is not by modeling or a framework suggested by AI or chatbots; instead, this requires a focus on human-to-human teaching and dialogue. Education surrounding humanities, social sciences, and the science of communication are just as vital as teaching physicians about anatomy and physiology. Certainly, education about emerging technologies and medical devices will also become important so providers can best incorporate these innovations to improve care without compromising patient experiences.","npd":22,"align":"left","styles":{},"tab":1,"ro":true,"z0":2,"z1":2},{"text":"    In the past, bedside teaching in medical school was an art practiced by careful observation and listening, with particular attention to eyes and body language as our professors handed down the invaluable unwritten and unspoken ways to express care, concern, and empathy for our patients. This human interaction has proven implications for patient satisfaction, motivation, and adherence to treatment recommendations.","npd":23,"align":"left","styles":{},"tab":1,"ro":true,"z0":2,"z1":2},{"text":"    Such unique and unspoken methods of communication of human emotions and interactions cannot be taught by AI or chatbots. Granted, medicine is often criticized for being decades behind in innovation, and as AI technology grows, health professionals should certainly embrace its benefits. However, they must also remain true to their values and the oath they have taken to serve their patients. It is in the patient's best interest for physicians to stay attuned to these trends and understand the benefits and risks of modern innovations in care.","npd":24,"align":"left","styles":{},"tab":1,"ro":true,"z0":2,"z1":2},{"start_tab":"Your Essay"},{"text":"","npd":25,"align":"left","styles":{},"tab":2,"z0":2,"z1":2}],"tabs":[{"title":"Text 1","features":"-blocks -copy","font_size":18,"interline":4},{"title":"Text 2","features":"-blocks -copy","font_size":18,"interline":4},{"title":"Your Essay","font_size":35,"interline":26}],"set_delays":{"heartbeat":25000,"inactive":300000,"silence":45000,"client_reconnect":5000,"client_disconnect_warn":60000,"client_disconnect_err":120000,"save_document":5000,"analyze_paragraph":1000,"spellcheck":500,"analyze_loaded_paragraphs":1000,"analyze_sentence":1000},"set_config":{"emulate_eye":true,"tabs":[{"features":"-blocks -copy","font_size":18,"interline":4},{"features":"-blocks -copy","font_size":18,"interline":4},{"font_size":35,"interline":26}],"template":[{"start_tab":"Text 1"},{"align":"center","ro":1,"styles":{"0":"bold"},"text":"Text 1","tab":0},{"ro":1,"text":"When faced with a particularly tough question on rounds during my intern year, I would run straight to the bathroom. There, I would flip through the medical reference book I carried in my pocket, find the answer and return to the group, ready to respond.","tab":0},{"ro":1,"text":"    At the time, I believed that my job was to memorize, to know the most arcane of medical eponyms by heart. Surely an excellent clinician would not need to consult a book or a computer to diagnose a patient. Or so I thought then.","tab":0},{"ro":1,"text":"    Not even two decades later, we find ourselves at the dawn of what many believe to be a new era in medicine, one in which artificial intelligence promises to write our notes, to communicate with patients, to offer diagnoses. The potential is dazzling. But as these systems improve and are integrated into our practice in the coming years, we will face complicated questions: Where does specialized expertise live? If the thought process to arrive at a diagnosis can be done by a computer \"co-pilot,\" how does that change the practice of medicine, for doctors and for patients?","tab":0},{"ro":1,"text":"    Though medicine is a field where breakthrough innovation saves lives, doctors are -- ironically -- relatively slow to adopt new technology.","tab":0},{"ro":1,"text":"    Still, the idea of a computer diagnostician has long been compelling. Doctors have tried to make machines that can \"think\" like a doctor and diagnose patients for decades, like a Dr. House-style program that can take in a set of disparate symptoms and suggest a unifying diagnosis. But early models were time-consuming to employ and ultimately not particularly useful in practice. They were limited in their utility until advances in natural language processing made generative A.I. -- in which a computer can actually create new content in the style of a human -- a reality. This is not the same as looking up a set of symptoms on Google; instead, these programs have the ability to synthesize data and \"think\" much like an expert.","tab":0},{"ro":1,"text":"    To date, we have not integrated generative A.I. into our work in the intensive care unit. But it seems clear that we inevitably will. One of the easiest ways to imagine using A.I. is when it comes to work that requires pattern recognition, such as reading X-rays. Even the best doctor may be less adept than a machine when it comes to recognizing complex patterns without bias. There is also a good deal of excitement about the possibility for A.I. programs to write our daily patient notes for us as a sort of electronic scribe, saving considerable time.","tab":0},{"ro":1,"text":"    Beyond saving us time, the intelligence in A.I. -- if used well -- could make us better at our jobs. Dr. Francisco Lopez-Jimenez, the co-director of A.I. in cardiology at the Mayo Clinic, has been studying the use of A.I. to read electrocardiograms, or ECGs, which are a simple recording of the heart's electrical activity. An expert cardiologist can glean all sorts of information from an ECG, but a computer can glean more, including an assessment of how well the heart is functioning -- which could help determine who would benefit from further testing.","tab":0},{"ro":1,"text":"    Even more remarkably, Dr. Lopez-Jimenez and his team found that when asked to predict age based on an ECG, the A.I. program would from time to time give an entirely incorrect response. At first, the researchers thought the machine simply wasn't great at age prediction based on the ECG -- until they realized that the machine was offering the \"biological\" rather than chronological age, explained Dr. Lopez-Jimenez. Based on the patterns of the ECG alone, the A.I. program knew more about a patient's aging than a clinician ever could.","tab":0},{"ro":1,"text":"    And this is just the start. Some studies are using A.I. to try to diagnose a patient's condition based on voice alone. Researchers promote the possibility of A.I. to speed drug discovery. But as an intensive care unit doctor, I find that what is most compelling is the ability of generative A.I. programs to diagnose a patient.","tab":0},{"ro":1,"text":"    Dr. Adam Rodman, an internist at Beth Israel Deaconess Hospital in Boston and a historian, found that the majority of his medical students are using Chat GPT already, to help them on rounds or even to help predict test questions. Curious about how A.I. would perform on tough medical cases, Dr. Rodman gave the notoriously challenging New England Journal of Medicine weekly case -- and found that the program offered the correct diagnosis in a list of possible diagnoses just over 60 percent of the time. This performance is most likely better than any individual could accomplish.","tab":0},{"ro":1,"text":"    Even when it comes to A.I. writing our notes for us, Dr. Rodman sees a trade-off. After all, notes are not simply drudgery; they also represent a time to take stock, to review the data and reflect on what comes next for our patients. If we offload that work, we surely gain time, but maybe we lose something too.","tab":0},{"ro":1,"text":"    But there is a balance here. Maybe the diagnoses offered by A.I. will become an adjunct to our own thought processes, not replacing us but allowing us all the tools to become better. A.I. can be part of that process, just one more tool that we use, but it will never replace a hand at the bedside, eye contact, understanding -- what it is to be a doctor.^","tab":0},{"start_tab":"Text 2"},{"align":"center","ro":1,"styles":{"0":"bold"},"text":"Text 2","tab":1},{"ro":1,"text":"A 49-year-old female notices new-onset vaginal bleeding over the past several days. She becomes concerned and seeks advice from her long-time family physician. When she calls, she is surprised to hear responses from an artificial intelligence (AI) platform. The call begins with an extensive library of prompts. When she presses 0 to speak with a human, she is told the next available appointment is in nine weeks. She hangs up and redials to discuss her problem with a pleasant computer voice, which almost sounds like a real person and asks her to describe her problem--eventually responding with a long-winded response with possible explanations for her bleeding. It then utilizes a proprietary algorithm to make recommendations which include lifestyle changes and watchful waiting, with instructions to dial back if the problem persists.","tab":1},{"ro":1,"text":"    Eventually, she loses patience and decides to visit the office in person. After briefly seeing her in the office, her doctor is concerned and orders a CT scan with the smart scheduler that uses a complex triage algorithm to schedule her imaging in 1-2 days. She then receives the results of the CT scan in an email and again goes through the scheduler system to book her surgery, which is again triaged based on perceived medical urgency. The night before the operation, the pre-operative anesthesia system automatically calls and asks dozens of questions through various menus, ending with lengthy instructions regarding eating, drinking, and pre-operative care. The program does not offer time to address her fears of going under anesthesia.","tab":1},{"ro":1,"text":"    The day of surgery, everything is increasingly efficient due to new AI-based systems. The operating room team already has her medical history in the electronic record, and she immediately goes to the operating room without needing to meet with the anesthesiologist or surgeon. All goes well, and four days later she gets an email with instructions to call a number and use a six-digit code to get information on the results of an ovarian biopsy. Then, a computer-generated AI voice informs her that she has high-grade serous ovarian cancer with metastasis.","tab":1},{"ro":1,"text":"    She breaks down and drops the phone in tears. There is nobody to comfort her, let alone answer her endless questions. Is this the nightmare scenario for future patients in our rapidly evolving healthcare system, or a reality in the setting of ongoing physician shortages, skyrocketing medical costs, and \"manmade medical errors\"?","tab":1},{"ro":1,"text":"    In order to preserve our sense of  compassion and humanity, healthcare providers must prioritize human-to-human communication when we deliver delicate news in order to foster caring relationships with our patients. This forms the basis of the humanity of medicine and the sacred doctor-patient relationship.","tab":1},{"ro":1,"text":"    That said, no health care provider can disagree that tedious tasks currently take us away from face-to-face, direct patient care. A study in JAMA Internal Medicine found that AI assistants may hold value in composing routine notes or drafting responses to a skyrocketing number of electronic messages from patients as physician demands and burnout rise. Simply put, this work is a call to action for the medical establishment to look inward and determine how we can prioritize the human connection among doctors and patients while taking advantage of AI.","tab":1},{"ro":1,"text":"    Overall, it appears that doctors are optimistic--but also expressing caution--regarding the potential for AI and large language models becoming part of a toolkit for promoting more effective communication between patients and healthcare providers. Certainly, this technology holds promise, as science communication for years has been marred by complexity and inaccessibility to the lay public. Using AI to better communicate health advice and medical literature with the public will be valuable.","tab":1},{"ro":1,"text":"    As total medical knowledge grows exponentially, it is impossible for doctors to stay abreast of all medical advances and retain such detailed knowledge in our brains. On the contrary, both AI and robotics will inevitably be more effective in cataloging constantly changing medical knowledge. This can support evidence-based management for patients. However, physicians must hold onto their unique and special gifts of humanism and empathetic care for patients.","tab":1},{"ro":1,"text":"    We feel that the most effective way to restore empathy and compassion as the cornerstone of physician communication to patients is not by modeling or a framework suggested by AI or chatbots; instead, this requires a focus on human-to-human teaching and dialogue. Education surrounding humanities, social sciences, and the science of communication are just as vital as teaching physicians about anatomy and physiology. Certainly, education about emerging technologies and medical devices will also become important so providers can best incorporate these innovations to improve care without compromising patient experiences.","tab":1},{"ro":1,"text":"    In the past, bedside teaching in medical school was an art practiced by careful observation and listening, with particular attention to eyes and body language as our professors handed down the invaluable unwritten and unspoken ways to express care, concern, and empathy for our patients. This human interaction has proven implications for patient satisfaction, motivation, and adherence to treatment recommendations.","tab":1},{"ro":1,"text":"    Such unique and unspoken methods of communication of human emotions and interactions cannot be taught by AI or chatbots. Granted, medicine is often criticized for being decades behind in innovation, and as AI technology grows, health professionals should certainly embrace its benefits. However, they must also remain true to their values and the oath they have taken to serve their patients. It is in the patient's best interest for physicians to stay attuned to these trends and understand the benefits and risks of modern innovations in care.","tab":1},{"start_tab":"Your Essay"},""],"modules":{}}}],"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":2,"t":1762903437269,"k":"resize","viewport_width":596,"viewport_height":861,"char_width":8.797,"char_height":23,"interline":2,"rows":34,"cols":67,"lpane_width":642,"rpane_width":642,"fb_width":300,"margin":10},{"z":3,"t":1762903437286,"k":"paragraph_id","npd":0},{"z":4,"t":1762903437286,"k":"paragraph_id","npd":1},{"z":5,"t":1762903437286,"k":"paragraph_id","npd":2},{"z":6,"t":1762903437286,"k":"paragraph_id","npd":3},{"z":7,"t":1762903437286,"k":"paragraph_id","npd":4},{"z":8,"t":1762903437286,"k":"paragraph_id","npd":5},{"z":9,"t":1762903437286,"k":"paragraph_id","npd":6},{"z":10,"t":1762903437286,"k":"paragraph_id","npd":7},{"z":11,"t":1762903437286,"k":"paragraph_id","npd":8},{"z":12,"t":1762903437286,"k":"paragraph_id","npd":9},{"z":13,"t":1762903437286,"k":"paragraph_id","npd":10},{"z":14,"t":1762903437286,"k":"paragraph_id","npd":11},{"z":15,"t":1762903437286,"k":"paragraph_id","npd":12},{"z":16,"t":1762903437286,"k":"paragraph_id","npd":13},{"z":17,"t":1762903437286,"k":"paragraph_id","npd":14},{"z":18,"t":1762903437286,"k":"paragraph_id","npd":15},{"z":19,"t":1762903437286,"k":"paragraph_id","npd":16},{"z":20,"t":1762903437286,"k":"paragraph_id","npd":17},{"z":21,"t":1762903437286,"k":"paragraph_id","npd":18},{"z":22,"t":1762903437286,"k":"paragraph_id","npd":19},{"z":23,"t":1762903437286,"k":"paragraph_id","npd":20},{"z":24,"t":1762903437286,"k":"paragraph_id","npd":21},{"z":25,"t":1762903437286,"k":"paragraph_id","npd":22},{"z":26,"t":1762903437286,"k":"paragraph_id","npd":23},{"z":27,"t":1762903437286,"k":"paragraph_id","npd":24},{"z":28,"t":1762903437287,"k":"paragraph_id","npd":25},{"z":29,"t":1762903437316,"k":"cursor","cur_row":0,"cur_col":0,"top_row":0,"cur":{"npd":0,"offset":0}},{"z":30,"t":1762903437318,"k":"set_tab","tab":0},{"z":31,"t":1762903437321,"k":"resize","viewport_width":674,"viewport_height":861,"char_width":9.896,"char_height":26,"interline":4,"rows":28,"cols":68,"cur_row":0,"cur_col":0,"top_row":0,"lpane_width":603,"rpane_width":603,"fb_width":300,"margin":10},{"z":32,"t":1762903437322,"k":"cursor","cur_row":0,"cur_col":30,"top_row":0,"cur":{"npd":0,"offset":0}}]},"tab":0,"level":"<<<"}
+{"z":2,"k":"resize","level":"debug","message":"applying event"}
+{"z":3,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":4,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":5,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":6,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":7,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":8,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":9,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":10,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":11,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":12,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":13,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":14,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":15,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":16,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":17,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":18,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":19,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":20,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":21,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":22,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":23,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":24,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":25,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":26,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":27,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":28,"k":"paragraph_id","level":"debug","message":"applying event"}
+{"z":29,"k":"cursor","level":"debug","message":"applying event"}
+{"z":30,"k":"set_tab","level":"debug","message":"applying event"}
+{"z":31,"k":"resize","level":"debug","message":"applying event"}
+{"z":32,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":32},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":33,"t":1762903437823,"k":"focus","is_focused":true}]},"tab":0,"level":"<<<"}
+{"z":33,"k":"focus","level":"debug","message":"applying event"}
+{"ack":{"act":33},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":34,"t":1762903438453,"k":"cursor","cur_row":1,"cur_col":2,"top_row":0,"cur":{"npd":1,"offset":2}}]},"tab":0,"level":"<<<"}
+{"z":34,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":34},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":35,"t":1762903438675,"k":"cursor","cur_row":2,"cur_col":4,"top_row":0,"cur":{"npd":1,"offset":70}}]},"tab":0,"level":"<<<"}
+{"z":35,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":35},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":36,"t":1762903438754,"k":"cursor","cur_row":2,"cur_col":6,"top_row":0,"cur":{"npd":1,"offset":72}}]},"tab":0,"level":"<<<"}
+{"z":36,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":36},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":37,"t":1762903438756,"k":"cursor","cur_row":2,"cur_col":7,"top_row":0,"cur":{"npd":1,"offset":73}}]},"tab":0,"level":"<<<"}
+{"z":37,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":37},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":38,"t":1762903438842,"k":"cursor","cur_row":3,"cur_col":24,"top_row":0,"cur":{"npd":1,"offset":156}}]},"tab":0,"level":"<<<"}
+{"z":38,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":38},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":39,"t":1762903438871,"k":"cursor","cur_row":3,"cur_col":25,"top_row":0,"cur":{"npd":1,"offset":157}}]},"tab":0,"level":"<<<"}
+{"z":39,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":39},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":40,"t":1762903438921,"k":"cursor","cur_row":3,"cur_col":26,"top_row":0,"cur":{"npd":1,"offset":158}}]},"tab":0,"level":"<<<"}
+{"z":40,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":40},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":41,"t":1762903438932,"k":"cursor","cur_row":4,"cur_col":27,"top_row":0,"cur":{"npd":1,"offset":223}}]},"tab":0,"level":"<<<"}
+{"z":41,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":41},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":42,"t":1762903439060,"k":"cursor","cur_row":7,"cur_col":35,"top_row":0,"cur":{"npd":2,"offset":165}}]},"tab":0,"level":"<<<"}
+{"z":42,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":42},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":43,"t":1762903439073,"k":"cursor","cur_row":8,"cur_col":35,"top_row":0,"cur":{"npd":2,"offset":225}}]},"tab":0,"level":"<<<"}
+{"z":43,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":43},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":44,"t":1762903439088,"k":"cursor","cur_row":8,"cur_col":34,"top_row":0,"cur":{"npd":2,"offset":224}}]},"tab":0,"level":"<<<"}
+{"z":44,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":44},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":45,"t":1762903439104,"k":"cursor","cur_row":8,"cur_col":33,"top_row":0,"cur":{"npd":2,"offset":223}}]},"tab":0,"level":"<<<"}
+{"z":45,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":45},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":46,"t":1762903439121,"k":"cursor","cur_row":8,"cur_col":31,"top_row":0,"cur":{"npd":2,"offset":221}}]},"tab":0,"level":"<<<"}
+{"z":46,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":46},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":47,"t":1762903439123,"k":"cursor","cur_row":9,"cur_col":31,"top_row":0,"cur":{"npd":3,"offset":31}}]},"tab":0,"level":"<<<"}
+{"z":47,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":47},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":48,"t":1762903439443,"k":"cursor","cur_row":8,"cur_col":36,"top_row":0,"cur":{"npd":2,"offset":226}}]},"tab":0,"level":"<<<"}
+{"z":48,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":48},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":49,"t":1762903439472,"k":"cursor","cur_row":8,"cur_col":37,"top_row":0,"cur":{"npd":2,"offset":227}}]},"tab":0,"level":"<<<"}
+{"z":49,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":49},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":50,"t":1762903439554,"k":"cursor","cur_row":9,"cur_col":36,"top_row":0,"cur":{"npd":3,"offset":36}}]},"tab":0,"level":"<<<"}
+{"z":50,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":50},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":51,"t":1762903439675,"k":"cursor","cur_row":16,"cur_col":24,"top_row":0,"cur":{"npd":3,"offset":479}}]},"tab":0,"level":"<<<"}
+{"z":51,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":51},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":52,"t":1762903439747,"k":"cursor","cur_row":15,"cur_col":24,"top_row":0,"cur":{"npd":3,"offset":413}}]},"tab":0,"level":"<<<"}
+{"z":52,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":52},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":53,"t":1762903439891,"k":"cursor","cur_row":12,"cur_col":19,"top_row":0,"cur":{"npd":3,"offset":212}}]},"tab":0,"level":"<<<"}
+{"z":53,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":53},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":54,"t":1762903439971,"k":"cursor","cur_row":12,"cur_col":20,"top_row":0,"cur":{"npd":3,"offset":213}}]},"tab":0,"level":"<<<"}
+{"z":54,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":54},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":55,"t":1762903439989,"k":"cursor","cur_row":11,"cur_col":22,"top_row":0,"cur":{"npd":3,"offset":147}}]},"tab":0,"level":"<<<"}
+{"z":55,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":55},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":56,"t":1762903440093,"k":"cursor","cur_row":11,"cur_col":52,"top_row":0,"cur":{"npd":3,"offset":177}}]},"tab":0,"level":"<<<"}
+{"z":56,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":56},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":57,"t":1762903440138,"k":"cursor","cur_row":12,"cur_col":52,"top_row":0,"cur":{"npd":3,"offset":245}}]},"tab":0,"level":"<<<"}
+{"z":57,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":57},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":58,"t":1762903440291,"k":"cursor","cur_row":17,"cur_col":39,"top_row":0,"cur":{"npd":3,"offset":556}}]},"tab":0,"level":"<<<"}
+{"z":58,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":58},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":59,"t":1762903440304,"k":"cursor","cur_row":17,"cur_col":38,"top_row":0,"cur":{"npd":3,"offset":555}}]},"tab":0,"level":"<<<"}
+{"z":59,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":59},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":60,"t":1762903440321,"k":"cursor","cur_row":17,"cur_col":36,"top_row":0,"cur":{"npd":3,"offset":553}}]},"tab":0,"level":"<<<"}
+{"z":60,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":60},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":61,"t":1762903440337,"k":"cursor","cur_row":17,"cur_col":34,"top_row":0,"cur":{"npd":3,"offset":551}}]},"tab":0,"level":"<<<"}
+{"z":61,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":61},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":62,"t":1762903440355,"k":"cursor","cur_row":15,"cur_col":28,"top_row":0,"cur":{"npd":3,"offset":417}}]},"tab":0,"level":"<<<"}
+{"z":62,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":62},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":63,"t":1762903440365,"k":"cursor","cur_row":14,"cur_col":26,"top_row":0,"cur":{"npd":3,"offset":350}}]},"tab":0,"level":"<<<"}
+{"z":63,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":63},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":64,"t":1762903440485,"k":"cursor","cur_row":11,"cur_col":19,"top_row":0,"cur":{"npd":3,"offset":144}}]},"tab":0,"level":"<<<"}
+{"z":64,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":64},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":65,"t":1762903440588,"k":"cursor","cur_row":12,"cur_col":20,"top_row":0,"cur":{"npd":3,"offset":213}}]},"tab":0,"level":"<<<"}
+{"z":65,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":65},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":66,"t":1762903440732,"k":"cursor","cur_row":20,"cur_col":11,"top_row":0,"cur":{"npd":4,"offset":143}}]},"tab":0,"level":"<<<"}
+{"z":66,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":66},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":67,"t":1762903441074,"k":"cursor","cur_row":19,"cur_col":11,"top_row":1,"cur":{"npd":4,"offset":143}}]},"tab":0,"level":"<<<"}
+{"z":67,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":67},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":68,"t":1762903441129,"k":"cursor","cur_row":18,"cur_col":11,"top_row":2,"cur":{"npd":4,"offset":143}}]},"tab":0,"level":"<<<"}
+{"z":68,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":68},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":69,"t":1762903441142,"k":"cursor","cur_row":16,"cur_col":11,"top_row":4,"cur":{"npd":4,"offset":143}}]},"tab":0,"level":"<<<"}
+{"z":69,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":69},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":70,"t":1762903441160,"k":"cursor","cur_row":14,"cur_col":11,"top_row":6,"cur":{"npd":4,"offset":143}}]},"tab":0,"level":"<<<"}
+{"z":70,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":70},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":71,"t":1762903441184,"k":"cursor","cur_row":11,"cur_col":11,"top_row":9,"cur":{"npd":4,"offset":143}}]},"tab":0,"level":"<<<"}
+{"z":71,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":71},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":72,"t":1762903441199,"k":"cursor","cur_row":8,"cur_col":11,"top_row":12,"cur":{"npd":4,"offset":143}}]},"tab":0,"level":"<<<"}
+{"z":72,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":72},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":73,"t":1762903441215,"k":"cursor","cur_row":5,"cur_col":11,"top_row":15,"cur":{"npd":4,"offset":143}}]},"tab":0,"level":"<<<"}
+{"z":73,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":73},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":74,"t":1762903441232,"k":"cursor","cur_row":2,"cur_col":11,"top_row":18,"cur":{"npd":4,"offset":143}}]},"tab":0,"level":"<<<"}
+{"z":74,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":74},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":75,"t":1762903441254,"k":"cursor","cur_row":1,"cur_col":11,"top_row":19,"cur":{"npd":4,"offset":143}}]},"tab":0,"level":"<<<"}
+{"z":75,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":75},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":76,"t":1762903441266,"k":"cursor","cur_row":0,"cur_col":11,"top_row":20,"cur":{"npd":4,"offset":143}}]},"tab":0,"level":"<<<"}
+{"z":76,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":76},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":77,"t":1762903441445,"k":"cursor","cur_row":18,"cur_col":19,"top_row":20,"cur":{"npd":6,"offset":346}}]},"tab":0,"level":"<<<"}
+{"z":77,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":77},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":78,"t":1762903441629,"k":"cursor","cur_row":18,"cur_col":36,"top_row":20,"cur":{"npd":6,"offset":363}}]},"tab":0,"level":"<<<"}
+{"z":78,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":78},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":79,"t":1762903441644,"k":"cursor","cur_row":18,"cur_col":37,"top_row":20,"cur":{"npd":6,"offset":364}}]},"tab":0,"level":"<<<"}
+{"z":79,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":79},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":80,"t":1762903442732,"k":"set_tab","tab":1}]},"tab":0,"level":"<<<"}
+{"z":80,"k":"set_tab","level":"debug","message":"applying event"}
+{"ack":{"act":80},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":81,"t":1762903442736,"k":"resize","viewport_width":674,"viewport_height":861,"char_width":9.896,"char_height":26,"interline":4,"rows":28,"cols":68,"cur_row":18,"cur_col":37,"top_row":0,"lpane_width":603,"rpane_width":603,"fb_width":300,"margin":10},{"z":82,"t":1762903442744,"k":"cursor","cur_row":0,"cur_col":30,"top_row":0,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":81,"k":"resize","level":"debug","message":"applying event"}
+{"z":82,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":82},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":2,"t":1762903443258,"x":149,"y":162,"cur_col":15,"cur_row":5,"k":"fix","start":1762903443258}]},"tab":1,"level":"<<<"}
+{"ack":{"act":82,"eye":2},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":3,"t":1762903443371,"x":156,"y":158,"cur_col":15,"cur_row":5,"k":"end","start":1762903443258,"dur":113}]},"tab":1,"level":"<<<"}
+{"ack":{"act":82,"eye":3},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":4,"t":1762903443459,"x":434,"y":180,"cur_col":43,"cur_row":6,"k":"fix","start":1762903443459}]},"tab":1,"level":"<<<"}
+{"ack":{"act":82,"eye":4},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":5,"t":1762903443579,"x":445,"y":268,"cur_col":44,"cur_row":8,"k":"end","start":1762903443459,"dur":120}]},"tab":1,"level":"<<<"}
+{"ack":{"act":82,"eye":5},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":6,"t":1762903443666,"x":434,"y":342,"cur_col":43,"cur_row":11,"k":"fix","start":1762903443666}]},"tab":1,"level":"<<<"}
+{"ack":{"act":82,"eye":6},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":7,"t":1762903443732,"x":392,"y":355,"cur_col":39,"cur_row":11,"k":"end","start":1762903443666,"dur":66}]},"tab":1,"level":"<<<"}
+{"ack":{"act":82,"eye":7},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":8,"t":1762903443842,"x":228,"y":292,"cur_col":23,"cur_row":9,"k":"fix","start":1762903443842}]},"tab":1,"level":"<<<"}
+{"ack":{"act":82,"eye":8},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":9,"t":1762903443914,"x":224,"y":264,"cur_col":22,"cur_row":8,"k":"end","start":1762903443842,"dur":72}]},"tab":1,"level":"<<<"}
+{"ack":{"act":82,"eye":9},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":10,"t":1762903444011,"x":289,"y":271,"cur_col":29,"cur_row":9,"k":"fix","start":1762903444011}]},"tab":1,"level":"<<<"}
+{"ack":{"act":82,"eye":10},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":11,"t":1762903444099,"x":297,"y":692,"cur_col":30,"cur_row":23,"k":"end","start":1762903444011,"dur":88}]},"tab":1,"level":"<<<"}
+{"ack":{"act":82,"eye":11},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":12,"t":1762903444186,"x":297,"y":720,"cur_col":30,"cur_row":24,"k":"fix","start":1762903444186}]},"tab":1,"level":"<<<"}
+{"ack":{"act":82,"eye":12},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":13,"t":1762903444276,"x":291,"y":711,"cur_col":29,"cur_row":23,"k":"end","start":1762903444186,"dur":90}]},"tab":1,"level":"<<<"}
+{"ack":{"act":82,"eye":13},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":14,"t":1762903444378,"x":281,"y":676,"cur_col":28,"cur_row":22,"k":"fix","start":1762903444378}]},"tab":1,"level":"<<<"}
+{"ack":{"act":82,"eye":14},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":15,"t":1762903444443,"x":283,"y":674,"cur_col":28,"cur_row":22,"k":"end","start":1762903444378,"dur":65}]},"tab":1,"level":"<<<"}
+{"ack":{"act":82,"eye":15},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":16,"t":1762903444524,"x":401,"y":765,"cur_col":40,"cur_row":25,"k":"fix","start":1762903444524}]},"tab":1,"level":"<<<"}
+{"ack":{"act":82,"eye":16},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":17,"t":1762903444619,"x":405,"y":799,"cur_col":40,"cur_row":26,"k":"end","start":1762903444524,"dur":95}]},"tab":1,"level":"<<<"}
+{"ack":{"act":82,"eye":17},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":18,"t":1762903444730,"x":336,"y":788,"cur_col":33,"cur_row":26,"k":"fix","start":1762903444730}]},"tab":1,"level":"<<<"}
+{"ack":{"act":82,"eye":18},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":19,"t":1762903444802,"x":329,"y":775,"cur_col":33,"cur_row":25,"k":"end","start":1762903444730,"dur":72}]},"tab":1,"level":"<<<"}
+{"ack":{"act":82,"eye":19},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":83,"t":1762903445024,"k":"cursor","cur_row":-1,"cur_col":30,"top_row":1,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":83,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":83,"eye":19},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":84,"t":1762903445095,"k":"cursor","cur_row":-2,"cur_col":30,"top_row":2,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":84,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":84,"eye":19},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":85,"t":1762903445115,"k":"cursor","cur_row":-3,"cur_col":30,"top_row":3,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":85,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":85,"eye":19},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":86,"t":1762903445132,"k":"cursor","cur_row":-5,"cur_col":30,"top_row":5,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":86,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":86,"eye":19},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":87,"t":1762903445158,"k":"cursor","cur_row":-7,"cur_col":30,"top_row":7,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":87,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":87,"eye":19},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":88,"t":1762903445174,"k":"cursor","cur_row":-9,"cur_col":30,"top_row":9,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":88,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":88,"eye":19},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":89,"t":1762903445188,"k":"cursor","cur_row":-11,"cur_col":30,"top_row":11,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":89,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":89,"eye":19},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":90,"t":1762903445196,"k":"cursor","cur_row":-13,"cur_col":30,"top_row":13,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":90,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":90,"eye":19},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":91,"t":1762903445229,"k":"cursor","cur_row":-14,"cur_col":30,"top_row":14,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":91,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":91,"eye":19},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":20,"t":1762903445450,"x":93,"y":569,"cur_col":9,"cur_row":18,"k":"fix","start":1762903445450}]},"tab":1,"level":"<<<"}
+{"ack":{"act":91,"eye":20},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":21,"t":1762903445546,"x":101,"y":566,"cur_col":10,"cur_row":18,"k":"end","start":1762903445450,"dur":96}]},"tab":1,"level":"<<<"}
+{"ack":{"act":91,"eye":21},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":22,"t":1762903445642,"x":167,"y":565,"cur_col":16,"cur_row":18,"k":"fix","start":1762903445642}]},"tab":1,"level":"<<<"}
+{"ack":{"act":91,"eye":22},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":23,"t":1762903445738,"x":209,"y":595,"cur_col":21,"cur_row":19,"k":"end","start":1762903445642,"dur":96}]},"tab":1,"level":"<<<"}
+{"ack":{"act":91,"eye":23},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":24,"t":1762903445826,"x":353,"y":774,"cur_col":35,"cur_row":25,"k":"fix","start":1762903445826}]},"tab":1,"level":"<<<"}
+{"ack":{"act":91,"eye":24},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":25,"t":1762903445914,"x":346,"y":805,"cur_col":34,"cur_row":26,"k":"end","start":1762903445826,"dur":88}]},"tab":1,"level":"<<<"}
+{"ack":{"act":91,"eye":25},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":26,"t":1762903446026,"x":312,"y":805,"cur_col":31,"cur_row":26,"k":"fix","start":1762903446026}]},"tab":1,"level":"<<<"}
+{"ack":{"act":91,"eye":26},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":27,"t":1762903446098,"x":311,"y":773,"cur_col":31,"cur_row":25,"k":"end","start":1762903446026,"dur":72}]},"tab":1,"level":"<<<"}
+{"ack":{"act":91,"eye":27},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":92,"t":1762903446355,"k":"cursor","cur_row":-15,"cur_col":30,"top_row":15,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":92,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":92,"eye":27},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":93,"t":1762903446374,"k":"cursor","cur_row":-18,"cur_col":30,"top_row":18,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":93,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":93,"eye":27},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":94,"t":1762903446390,"k":"cursor","cur_row":-21,"cur_col":30,"top_row":21,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":94,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":94,"eye":27},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":95,"t":1762903446412,"k":"cursor","cur_row":-25,"cur_col":30,"top_row":25,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":95,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":95,"eye":27},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":96,"t":1762903446431,"k":"cursor","cur_row":-29,"cur_col":30,"top_row":29,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":96,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":96,"eye":27},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":97,"t":1762903446449,"k":"cursor","cur_row":-32,"cur_col":30,"top_row":32,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":97,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":97,"eye":27},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":98,"t":1762903446464,"k":"cursor","cur_row":-35,"cur_col":30,"top_row":35,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":98,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":98,"eye":27},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":99,"t":1762903446484,"k":"cursor","cur_row":-37,"cur_col":30,"top_row":37,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":99,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":99,"eye":27},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":28,"t":1762903446746,"x":141,"y":603,"cur_col":14,"cur_row":20,"k":"fix","start":1762903446746}]},"tab":1,"level":"<<<"}
+{"ack":{"act":99,"eye":28},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":29,"t":1762903446851,"x":197,"y":586,"cur_col":19,"cur_row":19,"k":"end","start":1762903446746,"dur":105}]},"tab":1,"level":"<<<"}
+{"ack":{"act":99,"eye":29},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":30,"t":1762903446915,"x":243,"y":583,"cur_col":24,"cur_row":19,"k":"fix","start":1762903446915}]},"tab":1,"level":"<<<"}
+{"ack":{"act":99,"eye":30},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":31,"t":1762903447003,"x":252,"y":583,"cur_col":25,"cur_row":19,"k":"end","start":1762903446915,"dur":88}]},"tab":1,"level":"<<<"}
+{"ack":{"act":99,"eye":31},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":32,"t":1762903447086,"x":313,"y":637,"cur_col":31,"cur_row":21,"k":"fix","start":1762903447086}]},"tab":1,"level":"<<<"}
+{"ack":{"act":99,"eye":32},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":33,"t":1762903447181,"x":328,"y":683,"cur_col":33,"cur_row":22,"k":"end","start":1762903447086,"dur":95}]},"tab":1,"level":"<<<"}
+{"ack":{"act":99,"eye":33},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":100,"t":1762903447542,"k":"cursor","cur_row":-38,"cur_col":30,"top_row":38,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":100,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":100,"eye":33},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":101,"t":1762903447576,"k":"cursor","cur_row":-39,"cur_col":30,"top_row":39,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":101,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":101,"eye":33},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":102,"t":1762903447591,"k":"cursor","cur_row":-40,"cur_col":30,"top_row":40,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":102,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":102,"eye":33},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":103,"t":1762903447615,"k":"cursor","cur_row":-42,"cur_col":30,"top_row":42,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":103,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":103,"eye":33},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":104,"t":1762903447631,"k":"cursor","cur_row":-44,"cur_col":30,"top_row":44,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":104,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":104,"eye":33},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":105,"t":1762903447648,"k":"cursor","cur_row":-47,"cur_col":30,"top_row":47,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":105,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":105,"eye":33},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":106,"t":1762903447667,"k":"cursor","cur_row":-50,"cur_col":30,"top_row":50,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":106,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":106,"eye":33},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":107,"t":1762903447682,"k":"cursor","cur_row":-52,"cur_col":30,"top_row":52,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":107,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":107,"eye":33},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":108,"t":1762903447699,"k":"cursor","cur_row":-53,"cur_col":30,"top_row":53,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":108,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":108,"eye":33},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":109,"t":1762903447717,"k":"cursor","cur_row":-54,"cur_col":30,"top_row":54,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":109,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":109,"eye":33},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":34,"t":1762903447905,"x":156,"y":588,"cur_col":15,"cur_row":19,"k":"fix","start":1762903447905}]},"tab":1,"level":"<<<"}
+{"ack":{"act":109,"eye":34},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":35,"t":1762903447978,"x":156,"y":588,"cur_col":15,"cur_row":19,"k":"end","start":1762903447905,"dur":73}]},"tab":1,"level":"<<<"}
+{"ack":{"act":109,"eye":35},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":36,"t":1762903448074,"x":180,"y":586,"cur_col":18,"cur_row":19,"k":"fix","start":1762903448074}]},"tab":1,"level":"<<<"}
+{"ack":{"act":109,"eye":36},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":37,"t":1762903448156,"x":262,"y":584,"cur_col":26,"cur_row":19,"k":"end","start":1762903448074,"dur":82}]},"tab":1,"level":"<<<"}
+{"ack":{"act":109,"eye":37},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":38,"t":1762903448227,"x":427,"y":617,"cur_col":43,"cur_row":20,"k":"fix","start":1762903448227}]},"tab":1,"level":"<<<"}
+{"ack":{"act":109,"eye":38},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":39,"t":1762903448323,"x":456,"y":666,"cur_col":46,"cur_row":22,"k":"end","start":1762903448227,"dur":96}]},"tab":1,"level":"<<<"}
+{"ack":{"act":109,"eye":39},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":110,"t":1762903448682,"k":"cursor","cur_row":-55,"cur_col":30,"top_row":55,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":110,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":110,"eye":39},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":111,"t":1762903448696,"k":"cursor","cur_row":-57,"cur_col":30,"top_row":57,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":111,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":111,"eye":39},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":112,"t":1762903448716,"k":"cursor","cur_row":-59,"cur_col":30,"top_row":59,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":112,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":112,"eye":39},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":113,"t":1762903448732,"k":"cursor","cur_row":-62,"cur_col":30,"top_row":62,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":113,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":113,"eye":39},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":114,"t":1762903448750,"k":"cursor","cur_row":-65,"cur_col":30,"top_row":65,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":114,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":114,"eye":39},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":115,"t":1762903448766,"k":"cursor","cur_row":-67,"cur_col":30,"top_row":67,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":115,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":115,"eye":39},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":116,"t":1762903448781,"k":"cursor","cur_row":-69,"cur_col":30,"top_row":69,"cur":{"npd":13,"offset":0}}]},"tab":1,"level":"<<<"}
+{"z":116,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":116,"eye":39},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":40,"t":1762903449034,"x":187,"y":574,"cur_col":18,"cur_row":19,"k":"fix","start":1762903449034}]},"tab":1,"level":"<<<"}
+{"ack":{"act":116,"eye":40},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":41,"t":1762903449107,"x":187,"y":574,"cur_col":18,"cur_row":19,"k":"end","start":1762903449034,"dur":72}]},"tab":1,"level":"<<<"}
+{"ack":{"act":116,"eye":41},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":42,"t":1762903449195,"x":207,"y":571,"cur_col":20,"cur_row":19,"k":"fix","start":1762903449195}]},"tab":1,"level":"<<<"}
+{"ack":{"act":116,"eye":42},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":43,"t":1762903449285,"x":241,"y":571,"cur_col":24,"cur_row":19,"k":"end","start":1762903449195,"dur":90}]},"tab":1,"level":"<<<"}
+{"ack":{"act":116,"eye":43},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":44,"t":1762903449363,"x":381,"y":610,"cur_col":38,"cur_row":20,"k":"fix","start":1762903449363}]},"tab":1,"level":"<<<"}
+{"ack":{"act":116,"eye":44},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":45,"t":1762903449459,"x":392,"y":661,"cur_col":39,"cur_row":22,"k":"end","start":1762903449363,"dur":96}]},"tab":1,"level":"<<<"}
+{"ack":{"act":116,"eye":45},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":46,"t":1762903449906,"x":233,"y":566,"cur_col":23,"cur_row":18,"k":"fix","start":1762903449906}]},"tab":1,"level":"<<<"}
+{"ack":{"act":116,"eye":46},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":47,"t":1762903449970,"x":233,"y":566,"cur_col":23,"cur_row":18,"k":"end","start":1762903449906,"dur":64}]},"tab":1,"level":"<<<"}
+{"ack":{"act":116,"eye":47},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":48,"t":1762903450069,"x":356,"y":618,"cur_col":35,"cur_row":20,"k":"fix","start":1762903450069}]},"tab":1,"level":"<<<"}
+{"ack":{"act":116,"eye":48},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":49,"t":1762903450140,"x":359,"y":624,"cur_col":36,"cur_row":20,"k":"end","start":1762903450069,"dur":71}]},"tab":1,"level":"<<<"}
+{"ack":{"act":116,"eye":49},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":50,"t":1762903450204,"x":350,"y":665,"cur_col":35,"cur_row":22,"k":"fix","start":1762903450204}]},"tab":1,"level":"<<<"}
+{"ack":{"act":116,"eye":50},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"eye":[{"z":51,"t":1762903450316,"x":344,"y":685,"cur_col":34,"cur_row":22,"k":"end","start":1762903450204,"dur":112}]},"tab":1,"level":"<<<"}
+{"ack":{"act":116,"eye":51},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":117,"t":1762903451251,"k":"set_tab","tab":2}]},"tab":1,"level":"<<<"}
+{"z":117,"k":"set_tab","level":"debug","message":"applying event"}
+{"ack":{"act":117,"eye":51},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":118,"t":1762903451256,"k":"resize","viewport_width":1327,"viewport_height":861,"char_width":19.243,"char_height":50,"interline":26,"rows":11,"cols":68,"cur_row":-69,"cur_col":30,"top_row":0,"lpane_width":252.99,"rpane_width":300,"fb_width":300,"margin":10},{"z":119,"t":1762903451260,"k":"cursor","cur_row":0,"cur_col":0,"top_row":0,"cur":{"npd":25,"offset":0}}]},"tab":2,"level":"<<<"}
+{"z":118,"k":"resize","level":"debug","message":"applying event"}
+{"z":119,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":119,"eye":51},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"inbox":{"ack":{"cmd":2},"key":[{"z":2,"t":1762903452223,"k":"down","iki":0,"code":87,"z_act":120}]},"tab":2,"level":"<<<"}
+{"ack":{"act":119,"eye":51,"key":2},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":120,"t":1762903452228,"k":"edit","npd":25,"offset":0,"len":0,"repl":"w","repl_styles":{"0":""}},{"z":121,"t":1762903452231,"k":"cursor","cur_row":0,"cur_col":1,"top_row":0,"cur":{"npd":25,"offset":1}},{"z":122,"t":1762903452232,"k":"edit","npd":25,"offset":1,"len":0,"repl":"r","repl_styles":{"0":""}},{"z":123,"t":1762903452233,"k":"cursor","cur_row":0,"cur_col":2,"top_row":0,"cur":{"npd":25,"offset":2}}],"key":[{"z":3,"t":1762903452231,"k":"down","iki":8,"code":82,"z_act":122}]},"tab":2,"level":"<<<"}
+{"z":120,"k":"edit","level":"debug","message":"applying event"}
+{"z":121,"k":"cursor","level":"debug","message":"applying event"}
+{"z":122,"k":"edit","level":"debug","message":"applying event"}
+{"z":123,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":123,"eye":51,"key":3},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":124,"t":1762903452316,"k":"edit","npd":25,"offset":2,"len":0,"repl":"b","repl_styles":{"0":""}},{"z":125,"t":1762903452320,"k":"cursor","cur_row":0,"cur_col":3,"top_row":0,"cur":{"npd":25,"offset":3}},{"z":126,"t":1762903452430,"k":"edit","npd":25,"offset":3,"len":0,"repl":"e","repl_styles":{"0":""}},{"z":127,"t":1762903452432,"k":"cursor","cur_row":0,"cur_col":4,"top_row":0,"cur":{"npd":25,"offset":4}},{"z":128,"t":1762903452445,"k":"edit","npd":25,"offset":4,"len":0,"repl":"r","repl_styles":{"0":""}},{"z":129,"t":1762903452447,"k":"cursor","cur_row":0,"cur_col":5,"top_row":0,"cur":{"npd":25,"offset":5}},{"z":130,"t":1762903452492,"k":"edit","npd":25,"offset":5,"len":0,"repl":"h","repl_styles":{"0":""}},{"z":131,"t":1762903452494,"k":"cursor","cur_row":0,"cur_col":6,"top_row":0,"cur":{"npd":25,"offset":6}},{"z":132,"t":1762903452609,"k":"edit","npd":25,"offset":6,"len":0,"repl":"e","repl_styles":{"0":""}},{"z":133,"t":1762903452612,"k":"cursor","cur_row":0,"cur_col":7,"top_row":0,"cur":{"npd":25,"offset":7}},{"z":134,"t":1762903452631,"k":"edit","npd":25,"offset":7,"len":0,"repl":"r","repl_styles":{"0":""}},{"z":135,"t":1762903452633,"k":"cursor","cur_row":0,"cur_col":8,"top_row":0,"cur":{"npd":25,"offset":8}},{"z":136,"t":1762903452697,"k":"edit","npd":25,"offset":8,"len":0,"repl":"n","repl_styles":{"0":""}},{"z":137,"t":1762903452699,"k":"cursor","cur_row":0,"cur_col":9,"top_row":0,"cur":{"npd":25,"offset":9}},{"z":138,"t":1762903452813,"k":"edit","npd":25,"offset":9,"len":0,"repl":"d","repl_styles":{"0":""}},{"z":139,"t":1762903452816,"k":"cursor","cur_row":0,"cur_col":10,"top_row":0,"cur":{"npd":25,"offset":10}},{"z":140,"t":1762903452884,"k":"edit","npd":25,"offset":10,"len":0,"repl":"b","repl_styles":{"0":""}},{"z":141,"t":1762903452885,"k":"cursor","cur_row":0,"cur_col":11,"top_row":0,"cur":{"npd":25,"offset":11}},{"z":142,"t":1762903453005,"k":"edit","npd":25,"offset":11,"len":0,"repl":"d","repl_styles":{"0":""}},{"z":143,"t":1762903453006,"k":"cursor","cur_row":0,"cur_col":12,"top_row":0,"cur":{"npd":25,"offset":12}},{"z":144,"t":1762903453090,"k":"edit","npd":25,"offset":12,"len":0,"repl":"b","repl_styles":{"0":""}},{"z":145,"t":1762903453092,"k":"cursor","cur_row":0,"cur_col":13,"top_row":0,"cur":{"npd":25,"offset":13}},{"z":146,"t":1762903453093,"k":"edit","npd":25,"offset":13,"len":0,"repl":"h","repl_styles":{"0":""}},{"z":147,"t":1762903453095,"k":"cursor","cur_row":0,"cur_col":14,"top_row":0,"cur":{"npd":25,"offset":14}},{"z":148,"t":1762903453174,"k":"edit","npd":25,"offset":14,"len":0,"repl":"d","repl_styles":{"0":""}},{"z":149,"t":1762903453175,"k":"cursor","cur_row":0,"cur_col":15,"top_row":0,"cur":{"npd":25,"offset":15}},{"z":150,"t":1762903453267,"k":"edit","npd":25,"offset":15,"len":0,"repl":"n","repl_styles":{"0":""}},{"z":151,"t":1762903453269,"k":"cursor","cur_row":0,"cur_col":16,"top_row":0,"cur":{"npd":25,"offset":16}},{"z":152,"t":1762903453352,"k":"edit","npd":25,"offset":16,"len":0,"repl":"d","repl_styles":{"0":""}},{"z":153,"t":1762903453353,"k":"cursor","cur_row":0,"cur_col":17,"top_row":0,"cur":{"npd":25,"offset":17}},{"z":154,"t":1762903453444,"k":"edit","npd":25,"offset":17,"len":0,"repl":"n","repl_styles":{"0":""}},{"z":155,"t":1762903453446,"k":"cursor","cur_row":0,"cur_col":18,"top_row":0,"cur":{"npd":25,"offset":18}},{"z":156,"t":1762903453545,"k":"edit","npd":25,"offset":18,"len":0,"repl":"d","repl_styles":{"0":""}},{"z":157,"t":1762903453548,"k":"cursor","cur_row":0,"cur_col":19,"top_row":0,"cur":{"npd":25,"offset":19}},{"z":158,"t":1762903453621,"k":"edit","npd":25,"offset":19,"len":0,"repl":"j","repl_styles":{"0":""}},{"z":159,"t":1762903453622,"k":"cursor","cur_row":0,"cur_col":20,"top_row":0,"cur":{"npd":25,"offset":20}},{"z":160,"t":1762903453738,"k":"edit","npd":25,"offset":20,"len":0,"repl":"d","repl_styles":{"0":""}},{"z":161,"t":1762903453740,"k":"cursor","cur_row":0,"cur_col":21,"top_row":0,"cur":{"npd":25,"offset":21}},{"z":162,"t":1762903453747,"k":"edit","npd":25,"offset":21,"len":0,"repl":"s","repl_styles":{"0":""}},{"z":163,"t":1762903453749,"k":"cursor","cur_row":0,"cur_col":22,"top_row":0,"cur":{"npd":25,"offset":22}},{"z":164,"t":1762903453794,"k":"edit","npd":25,"offset":22,"len":0,"repl":"n","repl_styles":{"0":""}},{"z":165,"t":1762903453796,"k":"cursor","cur_row":0,"cur_col":23,"top_row":0,"cur":{"npd":25,"offset":23}},{"z":166,"t":1762903454003,"k":"edit","npd":25,"offset":23,"len":0,"repl":"n","repl_styles":{"0":""}},{"z":167,"t":1762903454004,"k":"cursor","cur_row":0,"cur_col":24,"top_row":0,"cur":{"npd":25,"offset":24}},{"z":168,"t":1762903454021,"k":"edit","npd":25,"offset":24,"len":0,"repl":"j","repl_styles":{"0":""}},{"z":169,"t":1762903454022,"k":"cursor","cur_row":0,"cur_col":25,"top_row":0,"cur":{"npd":25,"offset":25}}],"key":[{"z":4,"t":1762903452315,"k":"up","dur":92,"code":87},{"z":5,"t":1762903452315,"k":"down","iki":84,"code":66,"z_act":124},{"z":6,"t":1762903452370,"k":"up","dur":139,"code":82},{"z":7,"t":1762903452419,"k":"up","dur":104,"code":66},{"z":8,"t":1762903452430,"k":"down","iki":115,"code":69,"z_act":126},{"z":9,"t":1762903452445,"k":"down","iki":15,"code":82,"z_act":128},{"z":10,"t":1762903452491,"k":"down","iki":46,"code":72,"z_act":130},{"z":11,"t":1762903452536,"k":"up","dur":106,"code":69},{"z":12,"t":1762903452538,"k":"up","dur":93,"code":82},{"z":13,"t":1762903452606,"k":"up","dur":115,"code":72},{"z":14,"t":1762903452608,"k":"down","iki":117,"code":69,"z_act":132},{"z":15,"t":1762903452631,"k":"down","iki":23,"code":82,"z_act":134},{"z":16,"t":1762903452696,"k":"down","iki":65,"code":78,"z_act":136},{"z":17,"t":1762903452707,"k":"up","dur":99,"code":69},{"z":18,"t":1762903452731,"k":"up","dur":100,"code":82},{"z":19,"t":1762903452811,"k":"up","dur":115,"code":78},{"z":20,"t":1762903452812,"k":"down","iki":116,"code":68,"z_act":138},{"z":21,"t":1762903452883,"k":"down","iki":71,"code":66,"z_act":140},{"z":22,"t":1762903452909,"k":"up","dur":97,"code":68},{"z":23,"t":1762903453001,"k":"up","dur":118,"code":66},{"z":24,"t":1762903453004,"k":"down","iki":121,"code":68,"z_act":142},{"z":25,"t":1762903453087,"k":"up","dur":83,"code":68},{"z":26,"t":1762903453089,"k":"down","iki":85,"code":66,"z_act":144},{"z":27,"t":1762903453093,"k":"down","iki":4,"code":72,"z_act":146},{"z":28,"t":1762903453155,"k":"up","dur":66,"code":66},{"z":29,"t":1762903453164,"k":"up","dur":71,"code":72},{"z":30,"t":1762903453173,"k":"down","iki":80,"code":68,"z_act":148},{"z":31,"t":1762903453266,"k":"down","iki":93,"code":78,"z_act":150},{"z":32,"t":1762903453279,"k":"up","dur":106,"code":68},{"z":33,"t":1762903453352,"k":"down","iki":86,"code":68,"z_act":152},{"z":34,"t":1762903453367,"k":"up","dur":101,"code":78},{"z":35,"t":1762903453443,"k":"down","iki":91,"code":78,"z_act":154},{"z":36,"t":1762903453460,"k":"up","dur":108,"code":68},{"z":37,"t":1762903453531,"k":"up","dur":88,"code":78},{"z":38,"t":1762903453545,"k":"down","iki":102,"code":68,"z_act":156},{"z":39,"t":1762903453620,"k":"down","iki":75,"code":74,"z_act":158},{"z":40,"t":1762903453639,"k":"up","dur":94,"code":68},{"z":41,"t":1762903453707,"k":"up","dur":87,"code":74},{"z":42,"t":1762903453738,"k":"down","iki":118,"code":68,"z_act":160},{"z":43,"t":1762903453747,"k":"down","iki":9,"code":83,"z_act":162},{"z":44,"t":1762903453793,"k":"down","iki":46,"code":78,"z_act":164},{"z":45,"t":1762903453818,"k":"up","dur":71,"code":83},{"z":46,"t":1762903453827,"k":"up","dur":89,"code":68},{"z":47,"t":1762903453916,"k":"up","dur":123,"code":78},{"z":48,"t":1762903454002,"k":"down","iki":209,"code":78,"z_act":166},{"z":49,"t":1762903454020,"k":"down","iki":18,"code":74,"z_act":168},{"z":50,"t":1762903454048,"k":"up","dur":28,"code":74}]},"tab":2,"level":"<<<"}
+{"z":124,"k":"edit","level":"debug","message":"applying event"}
+{"z":125,"k":"cursor","level":"debug","message":"applying event"}
+{"z":126,"k":"edit","level":"debug","message":"applying event"}
+{"z":127,"k":"cursor","level":"debug","message":"applying event"}
+{"z":128,"k":"edit","level":"debug","message":"applying event"}
+{"z":129,"k":"cursor","level":"debug","message":"applying event"}
+{"z":130,"k":"edit","level":"debug","message":"applying event"}
+{"z":131,"k":"cursor","level":"debug","message":"applying event"}
+{"z":132,"k":"edit","level":"debug","message":"applying event"}
+{"z":133,"k":"cursor","level":"debug","message":"applying event"}
+{"z":134,"k":"edit","level":"debug","message":"applying event"}
+{"z":135,"k":"cursor","level":"debug","message":"applying event"}
+{"z":136,"k":"edit","level":"debug","message":"applying event"}
+{"z":137,"k":"cursor","level":"debug","message":"applying event"}
+{"z":138,"k":"edit","level":"debug","message":"applying event"}
+{"z":139,"k":"cursor","level":"debug","message":"applying event"}
+{"z":140,"k":"edit","level":"debug","message":"applying event"}
+{"z":141,"k":"cursor","level":"debug","message":"applying event"}
+{"z":142,"k":"edit","level":"debug","message":"applying event"}
+{"z":143,"k":"cursor","level":"debug","message":"applying event"}
+{"z":144,"k":"edit","level":"debug","message":"applying event"}
+{"z":145,"k":"cursor","level":"debug","message":"applying event"}
+{"z":146,"k":"edit","level":"debug","message":"applying event"}
+{"z":147,"k":"cursor","level":"debug","message":"applying event"}
+{"z":148,"k":"edit","level":"debug","message":"applying event"}
+{"z":149,"k":"cursor","level":"debug","message":"applying event"}
+{"z":150,"k":"edit","level":"debug","message":"applying event"}
+{"z":151,"k":"cursor","level":"debug","message":"applying event"}
+{"z":152,"k":"edit","level":"debug","message":"applying event"}
+{"z":153,"k":"cursor","level":"debug","message":"applying event"}
+{"z":154,"k":"edit","level":"debug","message":"applying event"}
+{"z":155,"k":"cursor","level":"debug","message":"applying event"}
+{"z":156,"k":"edit","level":"debug","message":"applying event"}
+{"z":157,"k":"cursor","level":"debug","message":"applying event"}
+{"z":158,"k":"edit","level":"debug","message":"applying event"}
+{"z":159,"k":"cursor","level":"debug","message":"applying event"}
+{"z":160,"k":"edit","level":"debug","message":"applying event"}
+{"z":161,"k":"cursor","level":"debug","message":"applying event"}
+{"z":162,"k":"edit","level":"debug","message":"applying event"}
+{"z":163,"k":"cursor","level":"debug","message":"applying event"}
+{"z":164,"k":"edit","level":"debug","message":"applying event"}
+{"z":165,"k":"cursor","level":"debug","message":"applying event"}
+{"z":166,"k":"edit","level":"debug","message":"applying event"}
+{"z":167,"k":"cursor","level":"debug","message":"applying event"}
+{"z":168,"k":"edit","level":"debug","message":"applying event"}
+{"z":169,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":169,"eye":51,"key":50},"level":">>>"}
+{"inbox":{"ack":{"cmd":2},"act":[{"z":170,"t":1762903454112,"k":"edit","npd":25,"offset":25,"len":0,"repl":"s","repl_styles":{"0":""}},{"z":171,"t":1762903454113,"k":"cursor","cur_row":0,"cur_col":26,"top_row":0,"cur":{"npd":25,"offset":26}},{"z":172,"t":1762903454178,"k":"edit","npd":25,"offset":26,"len":0,"repl":"n","repl_styles":{"0":""}},{"z":173,"t":1762903454180,"k":"cursor","cur_row":0,"cur_col":27,"top_row":0,"cur":{"npd":25,"offset":27}},{"z":174,"t":1762903454182,"k":"edit","npd":25,"offset":27,"len":0,"repl":"j","repl_styles":{"0":""}},{"z":175,"t":1762903454183,"k":"cursor","cur_row":0,"cur_col":28,"top_row":0,"cur":{"npd":25,"offset":28}}],"key":[{"z":51,"t":1762903454062,"k":"up","dur":60,"code":78},{"z":52,"t":1762903454112,"k":"down","iki":92,"code":83,"z_act":170},{"z":53,"t":1762903454176,"k":"up","dur":64,"code":83},{"z":54,"t":1762903454177,"k":"down","iki":65,"code":78,"z_act":172},{"z":55,"t":1762903454181,"k":"down","iki":4,"code":74,"z_act":174},{"z":56,"t":1762903454220,"k":"up","dur":43,"code":78},{"z":57,"t":1762903454222,"k":"up","dur":41,"code":74}]},"tab":2,"level":"<<<"}
+{"z":170,"k":"edit","level":"debug","message":"applying event"}
+{"z":171,"k":"cursor","level":"debug","message":"applying event"}
+{"z":172,"k":"edit","level":"debug","message":"applying event"}
+{"z":173,"k":"cursor","level":"debug","message":"applying event"}
+{"z":174,"k":"edit","level":"debug","message":"applying event"}
+{"z":175,"k":"cursor","level":"debug","message":"applying event"}
+{"ack":{"act":175,"eye":51,"key":57},"level":">>>"}
+{"level":"debug","message":"broadcast"}
+{"level":"<<<","message":"goodbye; will shut down"}
+{"level":"info","message":"destroying clone"}
+{"level":"info","message":"disconnecting client"}
+{"level":"info","message":"connection closed"}
+{"level":"info","message":"closing db3"}

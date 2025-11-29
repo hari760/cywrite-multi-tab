@@ -477,7 +477,7 @@ CW.extend(CW.Clone.prototype, {
       CW.async(this, 'broadcast', 100);
     }
     if (!live) {
-      this.log('debug', 'process_message', { channel: channel, msg: msg });
+      this.log('debug', 'process_message', { channel: channel, msg: msg ,tab:this.tab});
       if (msg.t) this.cur_t = msg.t;
       this.cur_z[channel] = msg.z;
       if (this.on_message_processed) this.on_message_processed.call(this, channel, msg);
